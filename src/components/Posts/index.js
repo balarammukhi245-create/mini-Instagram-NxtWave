@@ -61,8 +61,8 @@ class Posts extends Component {
 
   renderLoadingView = () => (
     // eslint-disable-next-line react/no-unknown-property
-    <div className='loader-container' testid='loader'>
-      <Loader type='TailSpin' color='#4094EF' height={50} width={50} />
+    <div className="loader-container" testid="loader">
+      <Loader type="TailSpin" color="#4094EF" height={50} width={50} />
     </div>
   )
 
@@ -72,16 +72,16 @@ class Posts extends Component {
         const {isDark} = value
         const failure = isDark ? 'failure-desc failure-desc2' : 'failure-desc'
         return (
-          <div className='failure-view'>
+          <div className="failure-view">
             <img
-              className='failure-image'
-              alt='failure view'
-              src='https://res.cloudinary.com/dxjowybhg/image/upload/v1663949381/failure-view_id1apf.png'
+              className="failure-image"
+              alt="failure view"
+              src="https://res.cloudinary.com/dxjowybhg/image/upload/v1663949381/failure-view_id1apf.png"
             />
             <p className={failure}>Something went wrong. Please try again</p>
             <button
-              className='failure-button'
-              type='button'
+              className="failure-button"
+              type="button"
               onClick={this.onRetry}
             >
               Try again
@@ -158,8 +158,8 @@ class Posts extends Component {
           unlikeIcon: this.onUnlikeButton,
         }}
       >
-        <div className='posts-list-container'>
-          <ul className='post-lists'>
+        <div className="posts-list-container">
+          <ul className="post-lists">
             {postLists.map(each => (
               <PostLists key={each.postId} posts={each} theme={theme} />
             ))}
